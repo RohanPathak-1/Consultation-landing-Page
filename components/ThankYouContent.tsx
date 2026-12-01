@@ -65,7 +65,7 @@ export function ThankYouContent() {
             <p className="mx-auto mt-3 max-w-2xl leading-7 text-slate-600">{pageCopy.video.description}</p>
             <div className="mt-7 overflow-hidden rounded-2xl border border-blue-100 bg-ink shadow-xl">
               <iframe
-                src="https://www.youtube-nocookie.com/embed/S36c2hElhwA?rel=0"
+                src="https://www.youtube-nocookie.com/embed/sQ5X9OxD4KY?rel=0"
                 title={pageCopy.video.heading}
                 className="aspect-video w-full bg-ink"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
