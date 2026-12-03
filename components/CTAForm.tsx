@@ -10,11 +10,11 @@ import { Reveal } from "@/components/Reveal";
 import { DEMO_COMPLETION_KEY } from "@/lib/demoFlow";
 import { normalizeWhatsappNumber } from "@/lib/phone";
 
-const FLODESK_FORM_ID = "6ae9c2d2d7770f548c26cb8e";
+const FLODESK_FORM_ID = "6b114a38dfabd66527e1702f";
 const FLODESK_ROOT_SELECTOR = `.ff-${FLODESK_FORM_ID}`;
 const FLODESK_SUBMIT_URL = `https://form.flodesk.com/forms/${FLODESK_FORM_ID}/submit`;
 const FLODESK_CONFIG =
-  "eyJ0cmlnZ2VyIjp7Im1vZGUiOiJpbW1lZGlhdGVseSIsInZhbHVlIjowfSwib25TdWNjZXNzIjp7Im1vZGUiOiJyZWRpcmVjdCIsIm1lc3NhZ2UiOiIiLCJyZWRpcmVjdFVybCI6Imh0dHBzOi8vY29uc3VsdGF0aW9uLnJvaGFuLXBhdGhhay5jb20ubnAvdGhhbmsteW91In0sImNvaSI6ZmFsc2UsInNob3dGb3JSZXR1cm5WaXNpdG9ycyI6dHJ1ZSwibm90aWZpY2F0aW9uIjpmYWxzZSwiZ2RwciI6eyJhY2NlcHRzTWFya2V0aW5nIjpmYWxzZSwicHJpdmFjeVBvbGljeSI6eyJlbmFibGVkIjpmYWxzZSwibWFuZGF0b3J5IjpmYWxzZX19LCJ0cmFja2luZ0NvbmZpZyI6eyJtZXRhUGl4ZWxJZCI6IiIsImNvb2tpZUJhbm5lckVuYWJsZWQiOmZhbHNlLCJnb29nbGVBbmFseXRpY3NJZCI6IiJ9fQ==";
+  "eyJ0cmlnZ2VyIjp7Im1vZGUiOiJpbW1lZGlhdGVseSIsInZhbHVlIjowfSwib25TdWNjZXNzIjp7Im1vZGUiOiJyZWRpcmVjdCIsIm1lc3NhZ2UiOiIiLCJyZWRpcmVjdFVybCI6Imh0dHBzOi8vY29uc3VsdGF0aW9uLnJvaGFuLXBhdGhhay5jb20ubnAvdGhhbmsteW91In0sImNvaSI6dHJ1ZSwic2hvd0ZvclJldHVyblZpc2l0b3JzIjp0cnVlLCJub3RpZmljYXRpb24iOnRydWUsImdkcHIiOnsiYWNjZXB0c01hcmtldGluZyI6ZmFsc2UsInByaXZhY3lQb2xpY3kiOnsiZW5hYmxlZCI6ZmFsc2UsIm1hbmRhdG9yeSI6ZmFsc2V9fSwidHJhY2tpbmdDb25maWciOnsibWV0YVBpeGVsSWQiOiIiLCJjb29raWVCYW5uZXJFbmFibGVkIjpmYWxzZSwiZ29vZ2xlQW5hbHl0aWNzSWQiOiIifX0=";
 
 type FlodeskFunction = ((...args: unknown[]) => void) & { q?: unknown[][] };
 
@@ -172,7 +172,7 @@ export function CTAForm() {
             >
               <div data-ff-el="content">
                 <div data-ff-el="fields" className="grid gap-5 sm:grid-cols-2">
-                  <FormField label={formCopy.fields.fullName.label} name="fullName" requiredLabel={formCopy.required}><input id="fullName" name="fields.fullName" type="text" minLength={2} maxLength={255} autoComplete="name" placeholder={formCopy.fields.fullName.placeholder} required className={inputClass} /></FormField>
+                  <FormField label={formCopy.fields.fullName.label} name="fullName" requiredLabel={formCopy.required}><input id="fullName" name="firstName" type="text" minLength={2} maxLength={255} autoComplete="name" placeholder={formCopy.fields.fullName.placeholder} required className={inputClass} /></FormField>
                   <FormField label={formCopy.fields.email.label} name="email" requiredLabel={formCopy.required}><input id="email" name="email" type="email" inputMode="email" maxLength={255} autoComplete="email" placeholder={formCopy.fields.email.placeholder} required className={inputClass} /></FormField>
                   <div className="sm:col-span-2"><FormField label={formCopy.fields.whatsapp.label} name="whatsapp" error={whatsappError} requiredLabel={formCopy.required}><InternationalPhoneField country={country} onCountryChange={(nextCountry) => { setCountry(nextCountry); setWhatsappError(undefined); }} language={language} labels={{ country: formCopy.fields.country.label, search: formCopy.fields.country.search, noResults: formCopy.fields.country.noResults }} input={<input id="whatsapp" name="fields.whatsappNumber" type="tel" inputMode="tel" autoComplete="tel" maxLength={255} placeholder={formCopy.fields.whatsapp.placeholder} required aria-invalid={Boolean(whatsappError)} aria-describedby={whatsappError ? "whatsapp-error" : undefined} onChange={() => setWhatsappError(undefined)} className="min-h-14 min-w-0 flex-1 rounded-r-xl px-3 text-base text-ink outline-none placeholder:text-slate-400 sm:px-4" />} /></FormField></div>
                   <FormField label={formCopy.fields.businessName.label} name="businessName" requiredLabel={formCopy.required}><input id="businessName" name="fields.businessName" type="text" minLength={2} maxLength={255} autoComplete="organization" placeholder={formCopy.fields.businessName.placeholder} required className={inputClass} /></FormField>
