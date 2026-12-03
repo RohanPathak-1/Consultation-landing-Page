@@ -98,9 +98,8 @@ export const translations = {
     thankYou: {
       confirmed: {
         eyebrow: "Free AI Marketing Consultation",
-        headline: "Congratulations! Your Free One-Hour AI Marketing Consultation Is Booked!",
-        message:
-          "Thank you for taking the first step toward growing your business with smarter marketing. Your consultation form is complete! During our free one-hour session, we’ll explore your marketing challenges and work on a customized AI-powered marketing plan you can start implementing immediately.",
+        headline: "Congratulations! Your Free Consultation Request Is Confirmed!",
+        message: "You're just one step away from your FREE one-hour AI Marketing Consultation.",
       },
       fallback: {
         eyebrow: "Consultation information",
@@ -109,21 +108,26 @@ export const translations = {
           "Submit the consultation request form first so I can review your business information and contact you about the next steps.",
         link: "Go to the Consultation Form",
       },
-      nextHeading: "What Happens Next?",
+      nextHeading: "What to Expect During Your Consultation",
       steps: [
-        { title: "Your Consultation Details", text: "Your information is ready for the next stage of the consultation process." },
-        { title: "Let’s Connect", text: "We’ll discuss your business, marketing challenges, and goals during our free one-hour session." },
+        { title: "Understand Your Business", text: "We'll explore your business, goals and marketing challenges." },
+        { title: "Identify Growth Opportunities", text: "We'll discuss practical ways to improve your leads, sales and revenue." },
         {
           title: "Your Customized AI Marketing Plan",
-          text: "You’ll learn practical AI-powered marketing strategies and receive actionable steps for your business.",
+          text: "You'll receive actionable AI-powered marketing strategies for your business.",
         },
       ],
       video: {
-        eyebrow: "Before you leave",
+        eyebrow: "One important step remaining",
         heading: "Before You Leave, Here’s a Special Message from Rohan.",
-        description: "Watch this quick personal message from Rohan and discover your next step toward growing your business.",
+        description: "Watch this short video to learn how to schedule your consultation.",
         demoLabel: "Temporary CC0 demonstration video — replace this file with Rohan’s final recording later.",
         unsupported: "Your browser does not support the video player.",
+      },
+      emailStep: {
+        heading: "Check Your Email & Book Your Date and Time",
+        description: "We've sent you an email with your consultation scheduling link. Open it and select your preferred date and time to finalize your booking.",
+        note: "Can't find the email? Check your Promotions or Spam folder.",
       },
       whatsapp: {
         heading: "Want to Connect with Me on WhatsApp?",
@@ -225,9 +229,8 @@ export const translations = {
     thankYou: {
       confirmed: {
         eyebrow: "निःशुल्क एआई मार्केटिङ परामर्श",
-        headline: "बधाई छ! तपाईंको निःशुल्क एक घण्टे एआई मार्केटिङ परामर्श बुक भयो!",
-        message:
-          "स्मार्ट मार्केटिङमार्फत आफ्नो व्यवसाय बढाउने पहिलो कदम चाल्नुभएकोमा धन्यवाद। तपाईंको परामर्श फारम पूरा भयो! हाम्रो निःशुल्क एक घण्टे सत्रमा हामी तपाईंका मार्केटिङ चुनौतीहरूबारे छलफल गर्नेछौँ र तुरुन्त लागू गर्न सकिने अनुकूलित एआई-आधारित मार्केटिङ योजनामा काम गर्नेछौँ।",
+        headline: "बधाई छ! तपाईंको निःशुल्क परामर्श अनुरोध पुष्टि भयो!",
+        message: "तपाईं आफ्नो निःशुल्क एक घण्टे एआई मार्केटिङ परामर्शबाट अब एक कदम मात्र टाढा हुनुहुन्छ।",
       },
       fallback: {
         eyebrow: "परामर्श जानकारी",
@@ -236,21 +239,26 @@ export const translations = {
           "पहिले परामर्श अनुरोध फारम पठाउनुहोस्, ताकि म तपाईंको व्यवसायको जानकारी हेरेर अर्को चरणबारे सम्पर्क गर्न सकूँ।",
         link: "परामर्श फारममा जानुहोस्",
       },
-      nextHeading: "अब के हुन्छ?",
+      nextHeading: "तपाईंको परामर्शमा के अपेक्षा गर्ने",
       steps: [
-        { title: "तपाईंको परामर्श विवरण", text: "तपाईंको जानकारी परामर्श प्रक्रियाको अर्को चरणका लागि तयार छ।" },
-        { title: "हामी सम्पर्कमा जोडिनेछौँ", text: "निःशुल्क एक घण्टे सत्रमा हामी तपाईंको व्यवसाय, मार्केटिङ चुनौती र लक्ष्यबारे छलफल गर्नेछौँ।" },
+        { title: "तपाईंको व्यवसाय बुझ्ने", text: "हामी तपाईंको व्यवसाय, लक्ष्य र मार्केटिङ चुनौतीहरूबारे छलफल गर्नेछौँ।" },
+        { title: "वृद्धिका अवसर पहिचान गर्ने", text: "हामी लिड, बिक्री र आम्दानी बढाउने व्यावहारिक उपायहरूबारे छलफल गर्नेछौँ।" },
         {
           title: "तपाईंको अनुकूलित एआई मार्केटिङ योजना",
-          text: "तपाईंले व्यावहारिक एआई-आधारित मार्केटिङ रणनीति सिक्नुहुनेछ र आफ्नो व्यवसायका लागि लागू गर्न सकिने कदम पाउनुहुनेछ।",
+          text: "तपाईंले आफ्नो व्यवसायका लागि लागू गर्न सकिने एआई-आधारित मार्केटिङ रणनीतिहरू पाउनुहुनेछ।",
         },
       ],
       video: {
-        eyebrow: "जानुअघि",
+        eyebrow: "एउटा महत्त्वपूर्ण कदम बाँकी छ",
         heading: "जानुअघि, रोहनको विशेष सन्देश हेर्नुहोस्।",
-        description: "रोहनको भावी परामर्श सन्देश यस भागमा कस्तो देखिनेछ भन्ने पूर्वावलोकन गर्नुहोस्।",
+        description: "आफ्नो परामर्शको समय कसरी तय गर्ने भनेर जान्न यो छोटो भिडियो हेर्नुहोस्।",
         demoLabel: "अस्थायी CC0 प्रदर्शन भिडियो — पछि यो फाइललाई रोहनको अन्तिम रेकर्डिङले बदल्नुहोस्।",
         unsupported: "तपाईंको ब्राउजरले भिडियो प्लेयर समर्थन गर्दैन।",
+      },
+      emailStep: {
+        heading: "इमेल हेर्नुहोस् र मिति तथा समय बुक गर्नुहोस्",
+        description: "हामीले तपाईंलाई परामर्शको समय तय गर्ने लिङ्क इमेल गरेका छौँ। आफ्नो बुकिङ पूरा गर्न इमेल खोलेर आफूलाई उपयुक्त मिति र समय छान्नुहोस्।",
+        note: "इमेल भेटिएन? Promotions वा Spam फोल्डर जाँच्नुहोस्।",
       },
       whatsapp: {
         heading: "मसँग ह्वाट्सएपमा जोडिन चाहनुहुन्छ?",

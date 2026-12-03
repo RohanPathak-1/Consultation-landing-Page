@@ -52,14 +52,7 @@ export function ThankYouContent() {
             <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">{pageCopy.confirmed.message}</p>
           </div>
 
-          <div className="mx-auto mt-12 max-w-3xl">
-            <Reveal><h2 className="text-center text-2xl font-extrabold text-ink sm:text-3xl">{pageCopy.nextHeading}</h2></Reveal>
-            <div className="mt-7 grid gap-4">
-              {pageCopy.steps.map((step, index) => <Reveal key={step.title} delay={index * 100}><article className="interactive-card flex gap-4 rounded-2xl border border-blue-100 bg-soft p-5 sm:p-6"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand text-sm font-extrabold text-white">{index + 1}</span><div><h3 className="font-extrabold text-ink">{step.title}</h3><p className="mt-2 leading-7 text-slate-600">{step.text}</p></div></article></Reveal>)}
-            </div>
-          </div>
-
-          <Reveal className="mt-14 text-center">
+          <Reveal className="mt-9 text-center sm:mt-11">
             <p className="eyebrow">{pageCopy.video.eyebrow}</p>
             <h2 className="mt-3 text-balance text-2xl font-extrabold text-ink sm:text-3xl">{pageCopy.video.heading}</h2>
             <p className="mx-auto mt-3 max-w-2xl leading-7 text-slate-600">{pageCopy.video.description}</p>
@@ -74,6 +67,19 @@ export function ThankYouContent() {
               />
             </div>
           </Reveal>
+
+          <Reveal className="mt-8 rounded-[2rem] border border-blue-200 bg-soft p-6 text-center sm:p-9">
+            <h2 className="text-2xl font-extrabold text-ink sm:text-3xl">{pageCopy.emailStep.heading}</h2>
+            <p className="mx-auto mt-3 max-w-2xl leading-7 text-slate-600">{pageCopy.emailStep.description}</p>
+            <p className="mx-auto mt-3 max-w-2xl text-sm font-semibold leading-6 text-brand">{pageCopy.emailStep.note}</p>
+          </Reveal>
+
+          <div className="mx-auto mt-14 max-w-3xl">
+            <Reveal><h2 className="text-center text-2xl font-extrabold text-ink sm:text-3xl">{pageCopy.nextHeading}</h2></Reveal>
+            <div className="mt-7 grid gap-4">
+              {pageCopy.steps.map((step, index) => <Reveal key={step.title} delay={index * 100}><article className="interactive-card flex gap-4 rounded-2xl border border-blue-100 bg-soft p-5 sm:p-6"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand text-sm font-extrabold text-white">{index + 1}</span><div><h3 className="font-extrabold text-ink">{step.title}</h3><p className="mt-2 leading-7 text-slate-600">{step.text}</p></div></article></Reveal>)}
+            </div>
+          </div>
 
           <Reveal className="mt-14 rounded-[2rem] border border-green-200 bg-green-50 p-6 text-center sm:p-9" delay={100}>
             <h2 className="text-2xl font-extrabold text-ink sm:text-3xl">{pageCopy.whatsapp.heading}</h2>
